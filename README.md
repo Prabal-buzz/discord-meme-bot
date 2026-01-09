@@ -38,10 +38,3 @@ Then in Discord, send `$meme` in a channel the bot can read and write to — it 
 **Security note:**
 - Keep your bot token secret. Never post it publicly or commit it to source control.
 - Regenerate the token in the Discord Developer Portal if it is ever exposed.
-
-**Files of interest:**
-- `bot.py` — main bot code
-- `.env` — contains `DISCORD_TOKEN` (not committed)
-- `.gitignore` — excludes `.env` and other artifacts
-
-If you'd like, I can add a `requirements.txt`, update `.gitignore`, or add a small example of how to run the bot in Docker. Which would you like next?
